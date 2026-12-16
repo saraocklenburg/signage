@@ -10,7 +10,7 @@
   </head>
   <body>
     <seq repeatCount="indefinite">
-      <video src="https://saraocklenburg.github.io/signage/Werbebildschirm%20Elmi%20(1).mp4" region="main"/>
+      <video src="https://saraocklenburg.github.io/signage/Werbebildschirm.mp4" region="main"/>
     </seq>
   </body>
 </smil>
