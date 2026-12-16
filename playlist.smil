@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<smil>
+<smil xmlns="http://www.w3.org/ns/SMIL" version="3.0">
+  <head>
+    <meta name="title" content="ESB Ladesaeule"/>
+    <meta http-equiv="Refresh" content="300"/>
+    <layout>
+      <root-layout width="1080" height="1920" backgroundColor="#000000"/>
+      <region regionName="main" left="0" top="0" width="1080" height="1920" fit="meet"/>
+    </layout>
+  </head>
   <body>
-    <seq>
-      <video src="Entwurf%20Werbebildschirm%20Elmi.mp4" />
+    <seq repeatCount="indefinite">
+      <video src="https://saraocklenburg.github.io/signage/Werbebildschirm%20Elmi%20(1).mp4" region="main"/>
     </seq>
   </body>
 </smil>
